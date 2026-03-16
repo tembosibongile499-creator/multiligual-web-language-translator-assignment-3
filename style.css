@@ -1,0 +1,145 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #f0f2f5;
+    font-family: 'Poppins', sans-serif;
+}
+.container {
+    max-width: 700px;
+    width: 100%;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.wrapper {
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+.text-input {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+}
+.text-input textarea {
+    height: 250px;
+    width: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    padding: 15px;
+    font-size: 18px;
+}
+.to-text {
+    border-left: 1px solid #ccc !important;
+    background: #f9f9f9;
+}
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    list-style: none;
+}
+.controls .row .icons i {
+    cursor: pointer;
+    color: #adadad;
+    margin: 0 5px;
+}
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #4A90E2;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 17px;
+}
+/* 1. Define Color Variables at the top */
+:root {
+    --bg-color: #f0f2f5;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --border-color: #cccccc;
+    --input-bg: #ffffff;
+    --secondary-text: #adadad;
+}
+
+/* 2. Define Dark Mode Values */
+body.dark-mode {
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #e0e0e0;
+    --border-color: #333333;
+    --input-bg: #252525;
+    --secondary-text: #888888;
+}
+
+/* 3. Update existing styles to use variables */
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease; /* Smooth transition */
+}
+
+.container {
+    background: var(--card-bg);
+}
+
+.wrapper {
+    border: 1px solid var(--border-color);
+}
+
+.text-input textarea {
+    background: var(--input-bg);
+    color: var(--text-color);
+}
+
+.to-text {
+    border-left: 1px solid var(--border-color) !important;
+    background: var(--input-bg);
+}
+
+select {
+    background: var(--card-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+/* Update these specific blocks in your style.css */
+
+.container {
+    max-width: 700px;
+    width: 100%;
+    background: var(--card-bg); /* Use the variable */
+    padding: 30px;
+    border-radius: 12px;
+    transition: background 0.3s ease;
+}
+
+.text-input textarea {
+    height: 250px;
+    width: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    padding: 15px;
+    font-size: 18px;
+    background: var(--input-bg); /* Use the variable */
+    color: var(--text-color);    /* Use the variable */
+}
+
+.to-text {
+    border-left: 1px solid var(--border-color) !important;
+    background: var(--input-bg) !important; /* Ensure this overrides */
+}
+
+/* Add this to make the icons and labels visible in dark mode */
+.controls .row .icons i, 
+.controls .row select,
+.exchange i {
+    color: var(--text-color);
+}
